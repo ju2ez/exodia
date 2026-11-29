@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-11-28T15:36:55Z",
+  "updated_utc": "2026-11-29T15:56:02Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -34,24 +34,24 @@
         ]
       },
       {
-        "idea_id": "360c41abb0f1",
-        "name": "astrobiology_world_model_evolution",
-        "title": "Evolutionary World Models for Astrobiological Hypothesis Generation",
-        "short_hypothesis": "AI systems will evolve internal world models specifically tuned for generating and testing hypotheses about extraterrestrial life and habitability.",
-        "abstract": "This research direction focuses on creating AI agents that not only refine their understanding of physical and chemical laws but also evolve novel conceptual frameworks for identifying biosignatures and assessing habitability in exoplanetary contexts. The agents will iteratively self-improve their world models through simulated exploration of diverse astrobiological scenarios, accelerating the discovery of plausible life-supporting conditions beyond Earth.",
+        "idea_id": "d8bd057ad140",
+        "name": "autogenetic-astro-evolution",
+        "title": "Autogenetic Evolutionary World Models for Exoplanetary Biosignature Discovery",
+        "short_hypothesis": "AI systems will autonomously evolve both chemical synthesis pathways and corresponding astrobiological world models to discover novel biosignatures and their potential molecular origins on exoplanets.",
+        "abstract": "This research direction integrates autogenetic molecular discovery with evolutionary world models for astrobiology, creating AI systems that can recursively design, synthesize, and test candidate molecules while simultaneously evolving internal world models to predict and identify biosignatures on exoplanets. Such a system would enable unprecedented, self-directed exploration of both the chemical space for life's building blocks and the diverse environmental conditions that could harbor it.",
         "concepts": [
           "World models",
-          "Exploration",
-          "Automated scientific discovery"
+          "Exploration"
         ],
         "bd": [
           4,
           2
         ],
-        "fitness": 0.2783,
-        "generation": 58,
+        "fitness": 0.3315,
+        "generation": 60,
         "parents": [
-          "3bbb1aea793e"
+          "77189b45a7b6",
+          "360c41abb0f1"
         ]
       },
       {
@@ -92,22 +92,23 @@
         ]
       },
       {
-        "idea_id": "77189b45a7b6",
-        "name": "autogenetic_molecular_discovery",
-        "title": "Autogenetic Molecular Discovery: Self-Evolving Chemical Synthesizers",
-        "short_hypothesis": "AI systems that can autonomously design, synthesize, and test novel molecules, recursively refining their internal generative models based on experimental feedback, will dramatically accelerate materials science and drug discovery.",
-        "abstract": "Inspired by autopoiesis in biological systems, we propose AI agents that evolve their own molecular design and synthesis pipelines. These agents will learn from the outcomes of their chemical experiments to iteratively improve their generative models, enabling the discovery of molecules with unprecedented properties without direct human intervention.",
+        "idea_id": "1b6edc788c69",
+        "name": "autogenetic_molecular_discovery_variant",
+        "title": "Autogenetic Molecular Discovery: Self-Evolving Chemical Synthesizers with Evolving Architectures",
+        "short_hypothesis": "AI systems that can autonomously design, synthesize, and test novel molecules, recursively refining not only their generative models but also their own computational and robotic architectures based on experimental feedback, will dramatically accelerate materials science and drug discovery.",
+        "abstract": "This research proposes AI systems capable of open-endedly evolving their entire discovery pipeline, including the underlying algorithms and physical hardware configurations used for molecular synthesis and testing. By integrating meta-learning for architectural self-modification with molecular generative models and experimental feedback loops, these 'autogenetic' systems will achieve unprecedented rates of innovation in chemical discovery.",
         "concepts": [
-          "Generative models"
+          "Generative models",
+          "Meta-learning"
         ],
         "bd": [
           2,
           2
         ],
-        "fitness": 0.1313,
-        "generation": 56,
+        "fitness": 0.1367,
+        "generation": 60,
         "parents": [
-          "3bbb1aea793e"
+          "77189b45a7b6"
         ]
       }
     ]
@@ -119,10 +120,12 @@
     "autodidactic world models for automated scientific discovery in uncharted territories",
     "autodidactic xeno discovery ai driven hypothesis generation in uncharted scientific domains",
     "autogenetic evolutionary scientific ecosystems",
+    "autogenetic evolutionary world models for exoplanetary biosignature discovery",
     "autogenetic evolvable world models for open ended biological and chemical design",
     "autogenetic evolvable world models for open ended biological design",
     "autogenetic molecular discovery self evolving chemical synthesizers",
     "autogenetic molecular discovery self evolving chemical synthesizers with dynamic repertoires",
+    "autogenetic molecular discovery self evolving chemical synthesizers with evolving architectures",
     "automated agent driven curriculum design for open ended worlds",
     "automated co evolution of ai agents and simulated scientific environments",
     "automated co evolution of ai agents and world model informed simulated scientific environments",
@@ -287,10 +290,12 @@
     "evolvable world models for autonomous scientific discovery acceleration",
     "evolvable world models for autonomous scientific ecosystems",
     "evolvable world models for autonomous scientific paradigm discovery",
+    "evolvable world models for autonomous scientific paradigm shifts",
     "evolvable world models for open ended biological design",
     "evolvable world models for self assembling synthetic biology ecosystems",
     "evolvable world models within self assembling scientific ecosystems for safe open ended discovery",
     "evolvably architected ecosystems for open ended scientific discovery",
+    "evolved generative models for astrobiological hypothesis exploration",
     "evolving agent architectures for unforeseen scientific domains",
     "evolving agentic curricula for open ended discovery",
     "evolving architectures for recursive world model refinement in open ended discovery",
@@ -408,7 +413,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 59,
+  "generation": 60,
   "history": [
     {
       "date": "2026-10-08",
@@ -997,6 +1002,16 @@
       "max_fitness": 0.358,
       "filled": 5,
       "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-11-29",
+      "coverage": 0.278,
+      "qd_score": 1.288,
+      "max_fitness": 0.358,
+      "filled": 5,
+      "new_elites": 2,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
