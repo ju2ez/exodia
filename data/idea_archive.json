@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-11-29T15:56:02Z",
+  "updated_utc": "2026-11-30T19:06:15Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -119,6 +119,7 @@
     "autodidactic refinement of hierarchical world models for autonomous scientific hypothesis generation",
     "autodidactic world models for automated scientific discovery in uncharted territories",
     "autodidactic xeno discovery ai driven hypothesis generation in uncharted scientific domains",
+    "autogenetic evolutionary ecosystems for molecular discovery",
     "autogenetic evolutionary scientific ecosystems",
     "autogenetic evolutionary world models for exoplanetary biosignature discovery",
     "autogenetic evolvable world models for open ended biological and chemical design",
@@ -351,6 +352,7 @@
     "open ended evolution of self improving world models for autonomous scientific discovery",
     "open ended evolution of self improving world models for scientific discovery",
     "quality diversity curricula for evolving multi agent scientific collectives",
+    "quality diversity driven ecosystems for evolving scientific hypotheses",
     "quality diversity driven emergent scientific ecosystems",
     "quality diversity driven evolutionary ecosystems for scientific discovery",
     "quality diversity driven evolvability ecosystems for scientific paradigm shifts",
@@ -362,6 +364,7 @@
     "quality diversity rl for curricula driven self assembling scientific ecosystems",
     "quality diversity rl for emergent scientific curricula and agent specialization",
     "quality diversity rl for evolving scientific agent ecosystems with adaptive curricula",
+    "quality diversity rl for self organizing scientific agent curricula",
     "quantifying knightian uncertainty in open ended ai risk assessment",
     "recursive domain agnostic world model evolution for general creative problem solving",
     "recursive evolution of self improving world models for autonomous scientific discovery",
@@ -413,7 +416,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 60,
+  "generation": 61,
   "history": [
     {
       "date": "2026-10-08",
@@ -1012,6 +1015,16 @@
       "max_fitness": 0.358,
       "filled": 5,
       "new_elites": 2,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-11-30",
+      "coverage": 0.278,
+      "qd_score": 1.288,
+      "max_fitness": 0.358,
+      "filled": 5,
+      "new_elites": 0,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
