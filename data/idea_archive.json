@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-11-30T20:18:41Z",
+  "updated_utc": "2026-12-02T02:18:40Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -124,6 +124,7 @@
     "autogenetic evolutionary ecosystems for open ended molecular discovery",
     "autogenetic evolutionary scientific ecosystems",
     "autogenetic evolutionary world models for exoplanetary biosignature discovery",
+    "autogenetic evolutionary world models for open ended astrobiological design and biosignature discovery",
     "autogenetic evolvable world models for open ended biological and chemical design",
     "autogenetic evolvable world models for open ended biological design",
     "autogenetic molecular discovery self evolving chemical synthesizers",
@@ -288,6 +289,7 @@
     "evolvable world model ecosystems for autonomous scientific discovery",
     "evolvable world models as autonomous scientific curators",
     "evolvable world models for artificial life",
+    "evolvable world models for automated scientific discovery",
     "evolvable world models for automated scientific discovery and hypothesis generation",
     "evolvable world models for autonomous scientific discovery",
     "evolvable world models for autonomous scientific discovery acceleration",
@@ -420,7 +422,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 62,
+  "generation": 63,
   "history": [
     {
       "date": "2026-10-08",
@@ -1034,6 +1036,16 @@
     },
     {
       "date": "2026-11-30",
+      "coverage": 0.278,
+      "qd_score": 1.288,
+      "max_fitness": 0.358,
+      "filled": 5,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-02",
       "coverage": 0.278,
       "qd_score": 1.288,
       "max_fitness": 0.358,
