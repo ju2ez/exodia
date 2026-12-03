@@ -1471,5 +1471,35 @@
     "new_ideas": 0,
     "themes_changed": true,
     "note": ""
+  },
+  {
+    "run_id": "20261203T071015",
+    "run_utc": "2026-12-03T07:11:13Z",
+    "from_sha": "3db111ac1425944818f944045c802dfcafda7646",
+    "to_sha": "6536730e746542f4f0bcd02ba2ad5430af2c7dd5",
+    "upstream_compare_url": "https://github.com/jennyzzt/awesome-open-ended/compare/3db111ac1425944818f944045c802dfcafda7646...6536730e746542f4f0bcd02ba2ad5430af2c7dd5",
+    "added": [
+      {
+        "entry_id": "f4d3a67b89f8",
+        "title": "The MineRL BASALT Competition on Learning from Human Feedback",
+        "category": "papers"
+      },
+      {
+        "entry_id": "50eee9903f59",
+        "title": "BEDD: The MineRL BASALT Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks",
+        "category": "papers"
+      }
+    ],
+    "removed": [],
+    "changed": [],
+    "counts": {
+      "added": 2,
+      "removed": 0,
+      "changed": 0,
+      "total_entries": 112
+    },
+    "new_ideas": 0,
+    "themes_changed": true,
+    "note": ""
   }
 ]
