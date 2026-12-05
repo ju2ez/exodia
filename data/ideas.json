@@ -250,5 +250,33 @@
     "feedback_count": 0,
     "moi_score": 0.8039,
     "moi_hindsight": 0.6544
+  },
+  {
+    "idea_id": "e1493c759c42",
+    "name": "behavioral_quines_qd",
+    "title": "Behavioral Quines: Open-Ended Self-Replication and Quality-Diversity in Code Generation Spaces",
+    "short_hypothesis": "Can we achieve open-ended evolutionary generation of diverse program behaviors by framing the search space around 'Behavioral Quines'—programs that output variations of their own source code or execution traces—coupled with Quality-Diversity (QD) algorithms driven by Large Language Models?",
+    "related_work": "Existing work on LLM-driven evolutionary search (e.g., PromptQuine, SwarmEvolve, Darwin-Gödel Machine) primarily focuses on optimizing textual prompts or program correctness against fixed objective functions or simple performance benchmarks. Traditional Quality-Diversity (MAP-Elites) applied to code relies on hand-crafted behavioral descriptors (e.g., syntactic AST features). This work diverges by defining open-endedness through *self-referential execution behaviors* (behavioral quines and autopoietic programs) where the behavior space itself emerges dynamically from how programs rewrite and observe their own execution traces, avoiding hand-crafted descriptor engineering.",
+    "abstract": "Open-endedness seeks systems that endlessly generate novel, complex artifacts. While recent advances leverage Large Language Models (LLMs) for code evolution, they often suffer from premature convergence or depend on human-engineered behavior descriptors for Quality-Diversity (QD) search. In this work, we propose 'Behavioral Quines', an open-ended evolution framework where LLM-generated code populations are evaluated not merely by static unit tests, but by their self-referential capacity to analyze, mutate, and simulate variants of their own execution trajectories. We introduce an emergent behavioral descriptor space derived from the semantic embeddings of program execution traces and code quine outputs. By embedding these traces into a MAP-Elites archive, the system drives a continuous co-evolutionary loop between code generation diversity and functional complexity without requiring hand-designed feature spaces. We outline simple, low-cost experiments using open-weight models to validate that this self-referential mechanism prevents mode collapse and discovers exponentially richer algorithmic diversity than standard instruction-tuned code generation baselines.",
+    "experiments": "1. **Baseline Environment Setup**: Construct a lightweight Python execution sandbox where LLM agents act as mutation operators (crossover and mutation via in-context prompting) within a MAP-Elites archive.\n2. **Behavioral Descriptor Extraction**: Define the behavior descriptor not via hand-crafted features, but via the low-dimensional UMAP projection of sentence embeddings of (a) the program's stdout/execution trace on diverse dummy inputs, and (b) its quine-like self-inspection output.\n3. **Evolutionary Run & Metrics**: Run the evolutionary loop for 500 generations using an open-source 8B/70B LLM. Evaluate diversity using Archive Coverage (fraction of filled cells in the behavior grid), Behavioral Novelty (mean distance in trace embedding space), and Algorithmic Complexity (measured via compressed file size and cyclomatic complexity).\n4. **Ablation Study**: Compare against (a) random search, (b) standard LLM evolutionary search without QD archive, and (c) QD with hand-crafted syntactic features (AST node counts) to demonstrate the superiority of trace-based behavioral quine spaces.",
+    "risk_factors_and_limitations": "Potential risks include infinite loops or unsafe code execution during sandbox evaluation, which must be strictly mitigated via timeout limits and restricted execution environments (e.g., restricted Python restricted globals/Docker containers). Another limitation is that trace embeddings might drift into trivial execution patterns; carefully shaping the probe inputs is necessary to ensure meaningful behavioral differentiation.",
+    "run_id": "20261205T153402",
+    "run_utc": "2026-12-05T15:35:05Z",
+    "model": "gemini-2.5-flash",
+    "source_sha": "content:44ec3719afe986fb",
+    "generated": true,
+    "realized": false,
+    "realized_paper_title": null,
+    "realized_paper_url": null,
+    "realized_entry_id": null,
+    "realized_score": null,
+    "issue_number": 14,
+    "issue_url": "https://github.com/ju2ez/exodia/issues/14",
+    "votes_up": 0,
+    "votes_down": 0,
+    "score": 0,
+    "feedback_count": 0,
+    "moi_score": 0.7087,
+    "moi_hindsight": 0.5933
   }
 ]
