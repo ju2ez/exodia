@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-07T20:32:43Z",
+  "updated_utc": "2026-12-08T18:17:55Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -293,6 +293,7 @@
     "evolvability as a design principle for self improving scientific discovery agents",
     "evolvability driven discovery ecosystems",
     "evolvability driven discovery ecosystems for scientific paradigm shifts",
+    "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
     "evolvable agent architectures for open ended scientific co discovery",
     "evolvable agentic architectures for open ended scientific innovation",
@@ -351,6 +352,7 @@
     "evolving generative world models for autonomous scientific hypothesis generation and validation",
     "evolving internal representations for open ended learning and generalization",
     "evolving meta architectures for open ended scientific paradigm discovery",
+    "evolving meta learning architectures for self assembling scientific discovery ecosystems",
     "evolving meta learning architectures for self assembling scientific ecosystems",
     "evolving meta learning architectures for self improving scientific ecosystems",
     "evolving morphogenetic protocols for self organizing artificial ecosystems",
@@ -382,6 +384,7 @@
     "evolving world models for autonomous scientific hypothesis generation and validation",
     "evolving world models for general creative problem solving in unforeseen domains",
     "evolving world models for generalizing creative scientific discovery",
+    "evolving world models for self assembling scientific ecosystems",
     "evolving world models within self assembling scientific ecosystems",
     "formal verification and safety guarantees for gödel machines",
     "formal verification of emergent scientific hypotheses from self improving world models",
@@ -404,6 +407,7 @@
     "quality diversity driven evolving scientific ecosystems",
     "quality diversity driven scientific discovery ecosystems",
     "quality diversity driven scientific ecosystems for novel paradigms",
+    "quality diversity evolutionary ecosystems for novel scientific hypotheses",
     "quality diversity guided evolutionary rl for emergent scientific agent specialization",
     "quality diversity reinforcement learning for curated scientific agent evolution",
     "quality diversity reinforcement learning for emergent scientific agent ecosystems",
@@ -468,7 +472,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 69,
+  "generation": 70,
   "history": [
     {
       "date": "2026-10-08",
@@ -1152,6 +1156,16 @@
     },
     {
       "date": "2026-12-07",
+      "coverage": 0.333,
+      "qd_score": 3.51,
+      "max_fitness": 0.743,
+      "filled": 6,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-08",
       "coverage": 0.333,
       "qd_score": 3.51,
       "max_fitness": 0.743,
