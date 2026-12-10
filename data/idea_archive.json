@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-09T20:52:24Z",
+  "updated_utc": "2026-12-10T22:35:09Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -151,6 +151,7 @@
     "autogenetic evolution of meta architectures for self assembling scientific ecosystems",
     "autogenetic evolutionary ecosystems for molecular discovery",
     "autogenetic evolutionary ecosystems for open ended molecular discovery",
+    "autogenetic evolutionary ecosystems for open ended scientific discovery",
     "autogenetic evolutionary meta world models for open ended exoplanetary biosignature discovery",
     "autogenetic evolutionary scientific ecosystems",
     "autogenetic evolutionary world models for exoplanetary biosignature discovery",
@@ -295,6 +296,7 @@
     "evolvability as a design principle for self improving scientific discovery agents",
     "evolvability driven discovery ecosystems",
     "evolvability driven discovery ecosystems for scientific paradigm shifts",
+    "evolvability driven ecosystems for autonomous molecular paradigm discovery",
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
     "evolvable agent architectures for open ended scientific co discovery",
@@ -351,6 +353,7 @@
     "evolving biological inspired world models for autonomous scientific discovery",
     "evolving complex reasoning chains through open ended prompt optimization",
     "evolving embodied world models for artificial life emergence",
+    "evolving generative world models for autonomous scientific hypothesis generation",
     "evolving generative world models for autonomous scientific hypothesis generation and validation",
     "evolving internal representations for open ended learning and generalization",
     "evolving meta architectures for open ended scientific paradigm discovery",
@@ -474,7 +477,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 71,
+  "generation": 72,
   "history": [
     {
       "date": "2026-10-08",
@@ -1178,6 +1181,16 @@
     },
     {
       "date": "2026-12-09",
+      "coverage": 0.333,
+      "qd_score": 3.51,
+      "max_fitness": 0.743,
+      "filled": 6,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-10",
       "coverage": 0.333,
       "qd_score": 3.51,
       "max_fitness": 0.743,
