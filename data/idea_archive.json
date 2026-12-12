@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-11T23:24:04Z",
+  "updated_utc": "2026-12-12T22:06:11Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -160,6 +160,8 @@
     "autogenetic evolutionary world models for open ended astrobiological design and biosignature discovery",
     "autogenetic evolvable world models for open ended biological and chemical design",
     "autogenetic evolvable world models for open ended biological design",
+    "autogenetic hyperagents for autonomous scientific world model construction",
+    "autogenetic hyperagents for iterative exoplanetary biosignature discovery and molecular origin elucidation",
     "autogenetic molecular discovery self evolving chemical synthesizers",
     "autogenetic molecular discovery self evolving chemical synthesizers with dynamic repertoires",
     "autogenetic molecular discovery self evolving chemical synthesizers with evolving architectures",
@@ -300,6 +302,7 @@
     "evolvability driven ecosystems for autonomous molecular paradigm discovery",
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
+    "evolvability driven quality diversity ecosystems for novel scientific niches",
     "evolvable agent architectures for open ended scientific co discovery",
     "evolvable agentic architectures for open ended scientific innovation",
     "evolvable architectures for modular scientific ecosystems via quality diversity",
@@ -480,7 +483,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 73,
+  "generation": 74,
   "history": [
     {
       "date": "2026-10-08",
@@ -1204,6 +1207,16 @@
     },
     {
       "date": "2026-12-11",
+      "coverage": 0.333,
+      "qd_score": 3.51,
+      "max_fitness": 0.743,
+      "filled": 6,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-12",
       "coverage": 0.333,
       "qd_score": 3.51,
       "max_fitness": 0.743,
