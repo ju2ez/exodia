@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-15T01:32:43Z",
+  "updated_utc": "2026-12-15T03:14:19Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -140,6 +140,27 @@
           "ce8333e358df",
           "ce8333e358df"
         ]
+      },
+      {
+        "idea_id": "6422af12143b",
+        "name": "evolving_communication_for_discovery",
+        "title": "Evolvability-Driven Discovery Ecosystems with Evolving Communication Protocols",
+        "short_hypothesis": "AI agents that can autonomously evolve their communication protocols alongside their internal structures will accelerate the discovery of scientific paradigms by enabling more effective collaborative exploration and knowledge synthesis.",
+        "abstract": "This research direction focuses on creating AI ecosystems where agents not only evolve their internal architectures and learning mechanisms but also their communication protocols. By allowing agents to autonomously develop and refine their methods of information exchange, we hypothesize that they will overcome current limitations in multi-agent collaboration, leading to more efficient and novel scientific discoveries and paradigm shifts.",
+        "concepts": [
+          "Multi-agent systems",
+          "Exploration"
+        ],
+        "bd": [
+          1,
+          2
+        ],
+        "fitness": 0.4941,
+        "generation": 77,
+        "parents": [
+          "58a0043137d9",
+          "58a0043137d9"
+        ]
       }
     ]
   },
@@ -168,6 +189,7 @@
     "autogenetic molecular discovery self evolving chemical synthesizers with dynamic repertoires",
     "autogenetic molecular discovery self evolving chemical synthesizers with evolving architectures",
     "autogenetic molecular ecosystems evolving architectures for self assembling scientific discovery",
+    "autogenetic molecular hyperagent ecosystems for evolving scientific paradigms",
     "autogenetic molecular hyperagent ecosystems for open ended scientific discovery",
     "autogenetic molecular hyperagent ecosystems for self evolving scientific paradigms",
     "autogenetic molecular hyperagents for open ended chemical synthesis and discovery",
@@ -305,6 +327,7 @@
     "evolvability driven discovery ecosystems",
     "evolvability driven discovery ecosystems for scientific paradigm shifts",
     "evolvability driven discovery ecosystems with adaptive representation spaces",
+    "evolvability driven discovery ecosystems with evolving communication protocols",
     "evolvability driven ecosystems for autonomous molecular paradigm discovery",
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
@@ -398,6 +421,7 @@
     "evolving world models for autonomous scientific discovery",
     "evolving world models for autonomous scientific discovery ecosystems",
     "evolving world models for autonomous scientific ecosystems",
+    "evolving world models for autonomous scientific hypothesis generation",
     "evolving world models for autonomous scientific hypothesis generation and validation",
     "evolving world models for general creative problem solving in unforeseen domains",
     "evolving world models for generalizing creative scientific discovery",
@@ -435,6 +459,7 @@
     "quality diversity reinforcement learning for self assembling scientific agent ecosystems",
     "quality diversity reinforcement learning for self organizing scientific curricula",
     "quality diversity rl for curricula driven self assembling scientific ecosystems",
+    "quality diversity rl for emergent scientific agent curricula",
     "quality diversity rl for emergent scientific curricula and agent specialization",
     "quality diversity rl for evolving scientific agent ecosystems with adaptive curricula",
     "quality diversity rl for evolving scientific agent societies",
@@ -494,7 +519,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 76,
+  "generation": 77,
   "history": [
     {
       "date": "2026-10-08",
@@ -1252,6 +1277,16 @@
       "qd_score": 3.525,
       "max_fitness": 0.743,
       "filled": 6,
+      "new_elites": 1,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-15",
+      "coverage": 0.389,
+      "qd_score": 4.019,
+      "max_fitness": 0.743,
+      "filled": 7,
       "new_elites": 1,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
