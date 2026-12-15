@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T21:28:37Z",
+  "updated_utc": "2026-12-15T01:32:43Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -14,14 +14,16 @@
     "n_bins": 3,
     "elites": [
       {
-        "idea_id": "0972914df5eb",
-        "name": "autogenetic_molecular_hyperagents",
-        "title": "Autogenetic Molecular Hyperagents for Open-Ended Scientific Discovery",
-        "short_hypothesis": "Self-improving AI agents with evolving architectures will autonomously discover novel molecular designs and optimize their own scientific discovery processes.",
-        "abstract": "This research direction proposes the development of 'autogenetic molecular hyperagents' – AI systems capable of not only designing and synthesizing novel molecules but also recursively improving their own computational and robotic architectures. Inspired by the principles of open-ended evolution and bootstrapping intelligence, these agents will move beyond fixed meta-learning mechanisms to autonomously refine their problem-solving strategies and representational vocabularies, accelerating scientific discovery in areas like materials science and drug development.",
+        "idea_id": "ec5374db12be",
+        "name": "autogenetic_ecosystems",
+        "title": "Autogenetic Molecular Hyperagent Ecosystems for Self-Evolving Scientific Paradigms",
+        "short_hypothesis": "Future AI research will focus on creating self-improving molecular hyperagents that evolve not only their own discovery processes and architectures but also the meta-learning frameworks and memory structures that govern entire scientific ecosystems.",
+        "abstract": "This research direction envisions the emergence of highly autonomous, self-improving AI systems capable of molecular design and scientific discovery, which will also recursively improve their own learning mechanisms and memory designs. These 'autogenetic hyperagent ecosystems' will leverage quality-diversity algorithms to evolve not just individual agent behaviors but also the meta-learning architectures and memory structures that enable the entire ecosystem to adapt and innovate in an open-ended manner, leading to emergent scientific paradigms.",
         "concepts": [
           "Open-ended learning",
           "Recursive self-improvement",
+          "Quality-diversity",
+          "Emergent abilities",
           "Meta-learning",
           "Automated scientific discovery"
         ],
@@ -29,11 +31,11 @@
           3,
           2
         ],
-        "fitness": 0.6599,
-        "generation": 64,
+        "fitness": 0.6745,
+        "generation": 76,
         "parents": [
-          "1b6edc788c69",
-          "1b6edc788c69"
+          "0972914df5eb",
+          "027de1710bd7"
         ]
       },
       {
@@ -167,6 +169,7 @@
     "autogenetic molecular discovery self evolving chemical synthesizers with evolving architectures",
     "autogenetic molecular ecosystems evolving architectures for self assembling scientific discovery",
     "autogenetic molecular hyperagent ecosystems for open ended scientific discovery",
+    "autogenetic molecular hyperagent ecosystems for self evolving scientific paradigms",
     "autogenetic molecular hyperagents for open ended chemical synthesis and discovery",
     "autogenetic molecular hyperagents for open ended scientific discovery",
     "autogenetic molecular hyperagents for self evolving scientific discovery",
@@ -301,6 +304,7 @@
     "evolvability as a design principle for self improving scientific discovery agents",
     "evolvability driven discovery ecosystems",
     "evolvability driven discovery ecosystems for scientific paradigm shifts",
+    "evolvability driven discovery ecosystems with adaptive representation spaces",
     "evolvability driven ecosystems for autonomous molecular paradigm discovery",
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
@@ -358,6 +362,7 @@
     "evolving autogenetic scientific ecosystems for exoplanetary biosignature discovery",
     "evolving autonomous ecosystems for open ended scientific discovery",
     "evolving biological inspired world models for autonomous scientific discovery",
+    "evolving chemical synthesis ecosystems ai driven laboratories with self optimizing robotic and generative architectures",
     "evolving complex reasoning chains through open ended prompt optimization",
     "evolving embodied world models for artificial life emergence",
     "evolving generative world models for autonomous scientific hypothesis generation",
@@ -416,6 +421,7 @@
     "quality diversity driven ecosystems for evolving scientific hypotheses",
     "quality diversity driven emergent scientific ecosystems",
     "quality diversity driven evolutionary ecosystems for scientific discovery",
+    "quality diversity driven evolvability ecosystems for scientific discovery",
     "quality diversity driven evolvability ecosystems for scientific paradigm shifts",
     "quality diversity driven evolving scientific ecosystems",
     "quality diversity driven scientific discovery ecosystems",
@@ -456,6 +462,7 @@
     "reinforcement learning driven self assembly of scientific agent collectives with emergent curricula",
     "reinforcement learning for quality diversity driven scientific ecosystem formation",
     "reinforcement learning for quality diversity guided self assembly of scientific ai ecosystems",
+    "reinforcement learning guided quality diversity for evolving scientific agent ecosystems",
     "reinforcement learning quality diversity for emergent scientific agent ecologies",
     "reinforcement learning quality diversity for evolving scientific agent ecosystems",
     "reinforcement learning with quality diversity for autonomous scientific ecosystem formation",
@@ -487,7 +494,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 75,
+  "generation": 76,
   "history": [
     {
       "date": "2026-10-08",
@@ -1236,6 +1243,16 @@
       "max_fitness": 0.743,
       "filled": 6,
       "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-15",
+      "coverage": 0.333,
+      "qd_score": 3.525,
+      "max_fitness": 0.743,
+      "filled": 6,
+      "new_elites": 1,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
