@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-15T03:14:19Z",
+  "updated_utc": "2026-12-16T02:16:59Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -183,6 +183,7 @@
     "autogenetic evolutionary world models for open ended astrobiological design and biosignature discovery",
     "autogenetic evolvable world models for open ended biological and chemical design",
     "autogenetic evolvable world models for open ended biological design",
+    "autogenetic hyperagent ecosystems with evolving communication for paradigm discovery",
     "autogenetic hyperagents for autonomous scientific world model construction",
     "autogenetic hyperagents for iterative exoplanetary biosignature discovery and molecular origin elucidation",
     "autogenetic molecular discovery self evolving chemical synthesizers",
@@ -347,6 +348,7 @@
     "evolvable ecosystem synthesis for emergent scientific paradigms",
     "evolvable meta learning architectures for self assembling evolvability ecosystems",
     "evolvable meta learning ecosystems for autonomous scientific discovery",
+    "evolvable meta learning ecosystems for open ended scientific discovery",
     "evolvable meta representation ecosystems for unforeseen scientific discovery",
     "evolvable modular ecosystems driven by self improving meta architectures",
     "evolvable modular quality diversity networks for scientific ecosystems",
@@ -491,6 +493,7 @@
     "reinforcement learning quality diversity for emergent scientific agent ecologies",
     "reinforcement learning quality diversity for evolving scientific agent ecosystems",
     "reinforcement learning with quality diversity for autonomous scientific ecosystem formation",
+    "reinforcement learning with quality diversity for emergent scientific agent collectives",
     "safe generalizing creative problem solving via self improving world models",
     "safe self evolving scientific ecosystems for unforeseen discovery",
     "safely adaptive creative discovery agents",
@@ -519,7 +522,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 77,
+  "generation": 78,
   "history": [
     {
       "date": "2026-10-08",
@@ -1288,6 +1291,16 @@
       "max_fitness": 0.743,
       "filled": 7,
       "new_elites": 1,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-16",
+      "coverage": 0.389,
+      "qd_score": 4.019,
+      "max_fitness": 0.743,
+      "filled": 7,
+      "new_elites": 0,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
