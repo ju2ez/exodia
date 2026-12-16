@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-16T02:16:59Z",
+  "updated_utc": "2026-12-16T17:16:58Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -184,6 +184,7 @@
     "autogenetic evolvable world models for open ended biological and chemical design",
     "autogenetic evolvable world models for open ended biological design",
     "autogenetic hyperagent ecosystems with evolving communication for paradigm discovery",
+    "autogenetic hyperagent ecosystems with evolving communication for scientific paradigm shifts",
     "autogenetic hyperagents for autonomous scientific world model construction",
     "autogenetic hyperagents for iterative exoplanetary biosignature discovery and molecular origin elucidation",
     "autogenetic molecular discovery self evolving chemical synthesizers",
@@ -228,6 +229,7 @@
     "developing safety frameworks for recursive self improving ai",
     "domain agnostic science generators ai for unforeseen scientific discovery",
     "dynamic synthesis of hierarchical world models for evolving scientific paradigms",
+    "eco evolutionary meta learning for autonomous scientific self improvement",
     "eco evolutionary systems for open ended scientific discovery",
     "embodied ai agents for open ended evolution of synthetic biological systems",
     "emergence of normative frameworks in self improving artificial life",
@@ -329,6 +331,7 @@
     "evolvability driven discovery ecosystems for scientific paradigm shifts",
     "evolvability driven discovery ecosystems with adaptive representation spaces",
     "evolvability driven discovery ecosystems with evolving communication protocols",
+    "evolvability driven discovery ecosystems with evolving llm communication protocols",
     "evolvability driven ecosystems for autonomous molecular paradigm discovery",
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
@@ -522,7 +525,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 78,
+  "generation": 79,
   "history": [
     {
       "date": "2026-10-08",
@@ -1291,6 +1294,16 @@
       "max_fitness": 0.743,
       "filled": 7,
       "new_elites": 1,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-16",
+      "coverage": 0.389,
+      "qd_score": 4.019,
+      "max_fitness": 0.743,
+      "filled": 7,
+      "new_elites": 0,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     },
