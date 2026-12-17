@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-16T17:16:58Z",
+  "updated_utc": "2026-12-17T13:00:08Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -31,7 +31,7 @@
           3,
           2
         ],
-        "fitness": 0.6745,
+        "fitness": 0.6599,
         "generation": 76,
         "parents": [
           "0972914df5eb",
@@ -52,7 +52,7 @@
           4,
           2
         ],
-        "fitness": 0.5998,
+        "fitness": 0.6002,
         "generation": 60,
         "parents": [
           "77189b45a7b6",
@@ -70,7 +70,7 @@
           5,
           2
         ],
-        "fitness": 0.5194,
+        "fitness": 0.5184,
         "generation": 55,
         "parents": [
           "2b1a37d0ba0e"
@@ -90,7 +90,7 @@
           0,
           2
         ],
-        "fitness": 0.5667,
+        "fitness": 0.5656,
         "generation": 11,
         "parents": [
           "da084a26f67d"
@@ -110,7 +110,7 @@
           2,
           2
         ],
-        "fitness": 0.422,
+        "fitness": 0.4294,
         "generation": 60,
         "parents": [
           "77189b45a7b6"
@@ -134,7 +134,7 @@
           3,
           1
         ],
-        "fitness": 0.7426,
+        "fitness": 0.7269,
         "generation": 64,
         "parents": [
           "ce8333e358df",
@@ -155,7 +155,7 @@
           1,
           2
         ],
-        "fitness": 0.4941,
+        "fitness": 0.4983,
         "generation": 77,
         "parents": [
           "58a0043137d9",
@@ -185,6 +185,7 @@
     "autogenetic evolvable world models for open ended biological design",
     "autogenetic hyperagent ecosystems with evolving communication for paradigm discovery",
     "autogenetic hyperagent ecosystems with evolving communication for scientific paradigm shifts",
+    "autogenetic hyperagent ecosystems with evolving communication protocols for open ended paradigm discovery",
     "autogenetic hyperagents for autonomous scientific world model construction",
     "autogenetic hyperagents for iterative exoplanetary biosignature discovery and molecular origin elucidation",
     "autogenetic molecular discovery self evolving chemical synthesizers",
@@ -197,6 +198,8 @@
     "autogenetic molecular hyperagents for open ended chemical synthesis and discovery",
     "autogenetic molecular hyperagents for open ended scientific discovery",
     "autogenetic molecular hyperagents for self evolving scientific discovery",
+    "autogenetic paradigm ecosystems for open ended scientific discovery",
+    "autogenetic world models for self evolving scientific paradigms",
     "automated agent driven curriculum design for open ended worlds",
     "automated co evolution of ai agents and simulated scientific environments",
     "automated co evolution of ai agents and world model informed simulated scientific environments",
@@ -525,7 +528,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 79,
+  "generation": 80,
   "history": [
     {
       "date": "2026-10-08",
@@ -1312,6 +1315,16 @@
       "coverage": 0.389,
       "qd_score": 4.019,
       "max_fitness": 0.743,
+      "filled": 7,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-17",
+      "coverage": 0.389,
+      "qd_score": 3.999,
+      "max_fitness": 0.727,
       "filled": 7,
       "new_elites": 0,
       "llm_calls": 6,
