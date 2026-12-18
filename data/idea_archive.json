@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-17T13:00:08Z",
+  "updated_utc": "2026-12-18T12:39:52Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -200,6 +200,7 @@
     "autogenetic molecular hyperagents for self evolving scientific discovery",
     "autogenetic paradigm ecosystems for open ended scientific discovery",
     "autogenetic world models for self evolving scientific paradigms",
+    "autogenetically evolving exoplanetary world models and biosignature discovery pipelines",
     "automated agent driven curriculum design for open ended worlds",
     "automated co evolution of ai agents and simulated scientific environments",
     "automated co evolution of ai agents and world model informed simulated scientific environments",
@@ -394,6 +395,7 @@
     "evolving autonomous ecosystems for open ended scientific discovery",
     "evolving biological inspired world models for autonomous scientific discovery",
     "evolving chemical synthesis ecosystems ai driven laboratories with self optimizing robotic and generative architectures",
+    "evolving communication protocols within evolving meta learning architectures for self assembling scientific ecosystems",
     "evolving complex reasoning chains through open ended prompt optimization",
     "evolving embodied world models for artificial life emergence",
     "evolving generative world models for autonomous scientific hypothesis generation",
@@ -402,6 +404,7 @@
     "evolving meta architectures for open ended scientific paradigm discovery",
     "evolving meta learning architectures for self assembling scientific discovery ecosystems",
     "evolving meta learning architectures for self assembling scientific ecosystems",
+    "evolving meta learning architectures for self assembling scientific ecosystems with adaptive world models",
     "evolving meta learning architectures for self improving scientific ecosystems",
     "evolving morphogenetic protocols for self organizing artificial ecosystems",
     "evolving oversight artificial life principles for safe self improving world models",
@@ -434,6 +437,7 @@
     "evolving world models for general creative problem solving in unforeseen domains",
     "evolving world models for generalizing creative scientific discovery",
     "evolving world models for self assembling scientific discovery ecosystems",
+    "evolving world models for self assembling scientific discovery engines",
     "evolving world models for self assembling scientific ecosystems",
     "evolving world models within self assembling scientific ecosystems",
     "formal verification and safety guarantees for gödel machines",
@@ -528,7 +532,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 80,
+  "generation": 81,
   "history": [
     {
       "date": "2026-10-08",
@@ -1322,6 +1326,16 @@
     },
     {
       "date": "2026-12-17",
+      "coverage": 0.389,
+      "qd_score": 3.999,
+      "max_fitness": 0.727,
+      "filled": 7,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-18",
       "coverage": 0.389,
       "qd_score": 3.999,
       "max_fitness": 0.727,
