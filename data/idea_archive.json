@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-18T12:39:52Z",
+  "updated_utc": "2026-12-19T11:59:34Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -161,6 +161,26 @@
           "58a0043137d9",
           "58a0043137d9"
         ]
+      },
+      {
+        "idea_id": "ba14d7bc9387",
+        "name": "autogenetic_ecosystem_architectures",
+        "title": "Autogenetic Ecosystems for Evolving Molecular and Meta-Architectures",
+        "short_hypothesis": "Self-evolving chemical synthesizers and self-assembling scientific ecosystems will merge, with evolving molecular discovery systems recursively refining the meta-learning architectures and memory designs of the broader scientific ecosystem.",
+        "abstract": "This research direction integrates autogenetic molecular discovery with evolving meta-learning architectures, proposing that AI systems will not only autonomously design and synthesize novel molecules but also recursively refine the meta-learning architectures and memory designs of the encompassing scientific ecosystem. This symbiotic evolution will accelerate both chemical discovery and the adaptive capabilities of AI-driven scientific research.",
+        "concepts": [
+          "Meta-learning"
+        ],
+        "bd": [
+          4,
+          1
+        ],
+        "fitness": 0.6244,
+        "generation": 82,
+        "parents": [
+          "1b6edc788c69",
+          "027de1710bd7"
+        ]
       }
     ]
   },
@@ -172,7 +192,9 @@
     "autodidactic xeno discovery ai driven hypothesis generation in uncharted scientific domains",
     "autogenetic astro chemo evolutionary systems for exoplanet biosignature discovery",
     "autogenetic astrochemical hyperagents for universal biosignature synthesis",
+    "autogenetic ecosystems for evolving molecular and meta architectures",
     "autogenetic evolution of meta architectures for self assembling scientific ecosystems",
+    "autogenetic evolution of self assembling scientific ecosystems for exoplanetary biosignature discovery",
     "autogenetic evolutionary ecosystems for molecular discovery",
     "autogenetic evolutionary ecosystems for open ended molecular discovery",
     "autogenetic evolutionary ecosystems for open ended scientific discovery",
@@ -532,7 +554,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 81,
+  "generation": 82,
   "history": [
     {
       "date": "2026-10-08",
@@ -1341,6 +1363,16 @@
       "max_fitness": 0.727,
       "filled": 7,
       "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-19",
+      "coverage": 0.444,
+      "qd_score": 4.623,
+      "max_fitness": 0.727,
+      "filled": 8,
+      "new_elites": 1,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
