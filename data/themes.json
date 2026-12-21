@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T15:10:09Z",
+  "generated_utc": "2026-12-21T16:39:37Z",
   "method": "tfidf_kmeans",
   "n_docs": 112,
   "top_keyphrases": [
@@ -841,109 +841,109 @@
       "concept": "Open-ended learning",
       "docs": 95,
       "share": 0.8482,
-      "citations": 11464
+      "citations": 11565
     },
     {
       "concept": "Reinforcement learning",
       "docs": 84,
       "share": 0.75,
-      "citations": 12089
+      "citations": 12190
     },
     {
       "concept": "Exploration",
       "docs": 78,
       "share": 0.6964,
-      "citations": 9819
+      "citations": 9898
     },
     {
       "concept": "Large language models (LLMs)",
       "docs": 66,
       "share": 0.5893,
-      "citations": 10338
+      "citations": 10417
     },
     {
       "concept": "Evolutionary computation",
       "docs": 62,
       "share": 0.5536,
-      "citations": 9405
+      "citations": 9484
     },
     {
       "concept": "Reward & objective design",
       "docs": 55,
       "share": 0.4911,
-      "citations": 8641
+      "citations": 8663
     },
     {
       "concept": "Multi-agent systems",
       "docs": 52,
       "share": 0.4643,
-      "citations": 5584
+      "citations": 5684
     },
     {
       "concept": "In-context learning",
       "docs": 47,
       "share": 0.4196,
-      "citations": 9214
+      "citations": 9215
     },
     {
       "concept": "Autonomous / LLM agents",
       "docs": 47,
       "share": 0.4196,
-      "citations": 9016
+      "citations": 9094
     },
     {
       "concept": "Unsupervised environment design",
       "docs": 46,
       "share": 0.4107,
-      "citations": 9702
+      "citations": 9724
     },
     {
       "concept": "POET / paired open-ended",
       "docs": 45,
       "share": 0.4018,
-      "citations": 7723
+      "citations": 7745
     },
     {
       "concept": "Intrinsic motivation & curiosity",
       "docs": 45,
       "share": 0.4018,
-      "citations": 7018
+      "citations": 7041
     },
     {
       "concept": "Generative models",
       "docs": 42,
       "share": 0.375,
-      "citations": 5825
+      "citations": 5904
     },
     {
       "concept": "Auto-curricula",
       "docs": 41,
       "share": 0.3661,
-      "citations": 9126
+      "citations": 9148
     },
     {
       "concept": "Embodied agents",
       "docs": 39,
       "share": 0.3482,
-      "citations": 7094
+      "citations": 7172
     },
     {
       "concept": "Quality-diversity",
       "docs": 38,
       "share": 0.3393,
-      "citations": 3973
+      "citations": 3974
     },
     {
       "concept": "Recursive self-improvement",
       "docs": 36,
       "share": 0.3214,
-      "citations": 7192
+      "citations": 7271
     },
     {
       "concept": "Emergent abilities",
       "docs": 35,
       "share": 0.3125,
-      "citations": 7305
+      "citations": 7405
     },
     {
       "concept": "Artificial life",
@@ -961,13 +961,13 @@
       "concept": "Compositionality",
       "docs": 29,
       "share": 0.2589,
-      "citations": 7113
+      "citations": 7191
     },
     {
       "concept": "Meta-learning",
       "docs": 29,
       "share": 0.2589,
-      "citations": 6886
+      "citations": 6908
     },
     {
       "concept": "Lifelong & continual learning",
@@ -979,31 +979,31 @@
       "concept": "Self-play",
       "docs": 29,
       "share": 0.2589,
-      "citations": 4583
+      "citations": 4683
     },
     {
       "concept": "AI-generating algorithms (AI-GAs)",
       "docs": 28,
       "share": 0.25,
-      "citations": 3517
+      "citations": 3518
     },
     {
       "concept": "Novelty search",
       "docs": 28,
       "share": 0.25,
-      "citations": 2594
+      "citations": 2595
     },
     {
       "concept": "Procedural content generation",
       "docs": 27,
       "share": 0.2411,
-      "citations": 2722
+      "citations": 2723
     },
     {
       "concept": "Program synthesis & code generation",
       "docs": 25,
       "share": 0.2232,
-      "citations": 6000
+      "citations": 6078
     },
     {
       "concept": "Autotelic / goal generation",
@@ -1027,19 +1027,19 @@
       "concept": "MAP-Elites",
       "docs": 21,
       "share": 0.1875,
-      "citations": 1183
+      "citations": 1184
     },
     {
       "concept": "Diversity-driven search",
       "docs": 19,
       "share": 0.1696,
-      "citations": 2245
+      "citations": 2246
     },
     {
       "concept": "Red-teaming & adversarial generation",
       "docs": 14,
       "share": 0.125,
-      "citations": 781
+      "citations": 782
     },
     {
       "concept": "Cellular automata & self-replication",
