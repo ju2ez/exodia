@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-20T12:09:09Z",
+  "updated_utc": "2026-12-21T15:35:47Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -97,23 +97,23 @@
         ]
       },
       {
-        "idea_id": "1b6edc788c69",
-        "name": "autogenetic_molecular_discovery_variant",
-        "title": "Autogenetic Molecular Discovery: Self-Evolving Chemical Synthesizers with Evolving Architectures",
-        "short_hypothesis": "AI systems that can autonomously design, synthesize, and test novel molecules, recursively refining not only their generative models but also their own computational and robotic architectures based on experimental feedback, will dramatically accelerate materials science and drug discovery.",
-        "abstract": "This research proposes AI systems capable of open-endedly evolving their entire discovery pipeline, including the underlying algorithms and physical hardware configurations used for molecular synthesis and testing. By integrating meta-learning for architectural self-modification with molecular generative models and experimental feedback loops, these 'autogenetic' systems will achieve unprecedented rates of innovation in chemical discovery.",
+        "idea_id": "8ab61d75bc9f",
+        "name": "evolving_comm_protocols_llm_ecosystems",
+        "title": "Evolvability-Driven Discovery Ecosystems with Evolving Communication Protocols for LLMs",
+        "short_hypothesis": "LLM-based AI agents that can autonomously evolve their communication protocols alongside their internal structures will accelerate scientific paradigm discovery by enabling more effective collaborative exploration and knowledge synthesis.",
+        "abstract": "This research proposes creating ecosystems of LLM-based agents that can dynamically adapt their communication methods to optimize collaborative problem-solving and knowledge sharing, moving beyond fixed interaction schemes. Such evolving protocols will enable agents to discover novel scientific paradigms by more effectively synthesizing information and exploring complex research spaces autonomously.",
         "concepts": [
-          "Generative models",
-          "Meta-learning"
+          "Large language models (LLMs)",
+          "Exploration"
         ],
         "bd": [
           2,
           2
         ],
-        "fitness": 0.4294,
-        "generation": 60,
+        "fitness": 0.5094,
+        "generation": 84,
         "parents": [
-          "77189b45a7b6"
+          "6422af12143b"
         ]
       },
       {
@@ -191,6 +191,7 @@
     "autodidactic world models for automated scientific discovery in uncharted territories",
     "autodidactic xeno discovery ai driven hypothesis generation in uncharted scientific domains",
     "autogenetic astro chemo evolutionary systems for exoplanet biosignature discovery",
+    "autogenetic astro ecosystems for recursive biosignature evolution",
     "autogenetic astrochemical hyperagents for universal biosignature synthesis",
     "autogenetic ecosystems for evolving molecular and meta architectures",
     "autogenetic evolution of meta architectures for self assembling scientific ecosystems",
@@ -358,7 +359,9 @@
     "evolvability driven discovery ecosystems",
     "evolvability driven discovery ecosystems for scientific paradigm shifts",
     "evolvability driven discovery ecosystems with adaptive representation spaces",
+    "evolvability driven discovery ecosystems with dynamically evolving communication protocols",
     "evolvability driven discovery ecosystems with evolving communication protocols",
+    "evolvability driven discovery ecosystems with evolving communication protocols for llms",
     "evolvability driven discovery ecosystems with evolving llm communication protocols",
     "evolvability driven ecosystems for autonomous molecular paradigm discovery",
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
@@ -489,6 +492,7 @@
     "quality diversity evolutionary ecosystems for novel scientific hypotheses",
     "quality diversity guided evolutionary rl for emergent scientific agent specialization",
     "quality diversity reinforcement learning for curated scientific agent evolution",
+    "quality diversity reinforcement learning for emergent scientific agent collectives",
     "quality diversity reinforcement learning for emergent scientific agent ecosystems",
     "quality diversity reinforcement learning for emergent scientific curricula and agent ecosystems",
     "quality diversity reinforcement learning for emergent scientific multi agent systems",
@@ -556,7 +560,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 83,
+  "generation": 84,
   "history": [
     {
       "date": "2026-10-08",
@@ -1385,6 +1389,16 @@
       "max_fitness": 0.727,
       "filled": 8,
       "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-21",
+      "coverage": 0.444,
+      "qd_score": 4.703,
+      "max_fitness": 0.727,
+      "filled": 8,
+      "new_elites": 1,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
