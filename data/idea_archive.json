@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-21T16:40:53Z",
+  "updated_utc": "2026-12-22T13:56:48Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -195,6 +195,7 @@
     "autogenetic astro ecosystems for recursive biosignature evolution",
     "autogenetic astrochemical hyperagents for universal biosignature synthesis",
     "autogenetic ecosystems for evolving molecular and meta architectures",
+    "autogenetic ecosystems with evolvably designed communication protocols for open ended scientific discovery",
     "autogenetic evolution of meta architectures for self assembling scientific ecosystems",
     "autogenetic evolution of self assembling scientific ecosystems for exoplanetary biosignature discovery",
     "autogenetic evolutionary ecosystems for molecular discovery",
@@ -526,6 +527,7 @@
     "recursive world model refinement for generalizing creative problem solving in unforeseen domains",
     "recursive world model refinement for unforeseen domain generalization",
     "reinforcement learning curricula for self assembling scientific agent collectives",
+    "reinforcement learning driven quality diversity for autonomous scientific curriculum generation",
     "reinforcement learning driven self assembly of scientific agent collectives with emergent curricula",
     "reinforcement learning for quality diversity driven scientific ecosystem formation",
     "reinforcement learning for quality diversity guided self assembly of scientific ai ecosystems",
@@ -563,7 +565,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 85,
+  "generation": 86,
   "history": [
     {
       "date": "2026-10-08",
@@ -1407,6 +1409,16 @@
     },
     {
       "date": "2026-12-21",
+      "coverage": 0.444,
+      "qd_score": 3.793,
+      "max_fitness": 0.669,
+      "filled": 8,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-22",
       "coverage": 0.444,
       "qd_score": 3.793,
       "max_fitness": 0.669,
