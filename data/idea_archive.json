@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-22T13:56:48Z",
+  "updated_utc": "2026-12-23T13:43:37Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -194,6 +194,7 @@
     "autogenetic astro ecosystems for recursive biosignature discovery and world model evolution",
     "autogenetic astro ecosystems for recursive biosignature evolution",
     "autogenetic astrochemical hyperagents for universal biosignature synthesis",
+    "autogenetic ecosystems for evolvably communicating scientific discovery agents",
     "autogenetic ecosystems for evolving molecular and meta architectures",
     "autogenetic ecosystems with evolvably designed communication protocols for open ended scientific discovery",
     "autogenetic evolution of meta architectures for self assembling scientific ecosystems",
@@ -370,6 +371,7 @@
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
     "evolvability driven quality diversity ecosystems for novel scientific niches",
+    "evolvability driven self improving discovery ecosystems with emergent communication protocols",
     "evolvable agent architectures for open ended scientific co discovery",
     "evolvable agentic architectures for open ended scientific innovation",
     "evolvable architectures for modular scientific ecosystems via quality diversity",
@@ -565,7 +567,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 86,
+  "generation": 87,
   "history": [
     {
       "date": "2026-10-08",
@@ -1419,6 +1421,16 @@
     },
     {
       "date": "2026-12-22",
+      "coverage": 0.444,
+      "qd_score": 3.793,
+      "max_fitness": 0.669,
+      "filled": 8,
+      "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-23",
       "coverage": 0.444,
       "qd_score": 3.793,
       "max_fitness": 0.669,
