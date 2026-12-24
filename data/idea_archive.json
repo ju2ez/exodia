@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-23T13:43:37Z",
+  "updated_utc": "2026-12-24T13:49:42Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -14,16 +14,15 @@
     "n_bins": 3,
     "elites": [
       {
-        "idea_id": "ec5374db12be",
-        "name": "autogenetic_ecosystems",
-        "title": "Autogenetic Molecular Hyperagent Ecosystems for Self-Evolving Scientific Paradigms",
-        "short_hypothesis": "Future AI research will focus on creating self-improving molecular hyperagents that evolve not only their own discovery processes and architectures but also the meta-learning frameworks and memory structures that govern entire scientific ecosystems.",
-        "abstract": "This research direction envisions the emergence of highly autonomous, self-improving AI systems capable of molecular design and scientific discovery, which will also recursively improve their own learning mechanisms and memory designs. These 'autogenetic hyperagent ecosystems' will leverage quality-diversity algorithms to evolve not just individual agent behaviors but also the meta-learning architectures and memory structures that enable the entire ecosystem to adapt and innovate in an open-ended manner, leading to emergent scientific paradigms.",
+        "idea_id": "6ec4afaff4a5",
+        "name": "EvolvingProtocolsMetaMemory",
+        "title": "Self-Assembling Scientific Ecosystems with Evolving Communication Protocols and Meta-Learning Memory Architectures",
+        "short_hypothesis": "AI ecosystems will accelerate open-ended scientific discovery by autonomously evolving both their inter-agent communication protocols and the meta-learning architectures governing their memory and learning processes.",
+        "abstract": "This research direction proposes the creation of self-assembling scientific ecosystems where AI agents not only evolve their internal structures and communication protocols for enhanced knowledge synthesis, but also dynamically adapt their meta-learning architectures and memory designs. By integrating insights from evolvability-driven discovery, evolving communication protocols, and meta-learning agentic memory, these ecosystems will achieve unprecedented levels of autonomy in self-improvement and open-ended scientific paradigm discovery.",
         "concepts": [
           "Open-ended learning",
           "Recursive self-improvement",
-          "Quality-diversity",
-          "Emergent abilities",
+          "Autonomous / LLM agents",
           "Meta-learning",
           "Automated scientific discovery"
         ],
@@ -31,10 +30,10 @@
           3,
           2
         ],
-        "fitness": 0.5905,
-        "generation": 76,
+        "fitness": 0.618,
+        "generation": 88,
         "parents": [
-          "0972914df5eb",
+          "8ab61d75bc9f",
           "027de1710bd7"
         ]
       },
@@ -52,7 +51,7 @@
           4,
           2
         ],
-        "fitness": 0.466,
+        "fitness": 0.5398,
         "generation": 60,
         "parents": [
           "77189b45a7b6",
@@ -70,7 +69,7 @@
           5,
           2
         ],
-        "fitness": 0.4048,
+        "fitness": 0.4287,
         "generation": 55,
         "parents": [
           "2b1a37d0ba0e"
@@ -90,7 +89,7 @@
           0,
           2
         ],
-        "fitness": 0.4437,
+        "fitness": 0.5027,
         "generation": 11,
         "parents": [
           "da084a26f67d"
@@ -110,7 +109,7 @@
           2,
           2
         ],
-        "fitness": 0.3502,
+        "fitness": 0.4061,
         "generation": 84,
         "parents": [
           "6422af12143b"
@@ -134,7 +133,7 @@
           3,
           1
         ],
-        "fitness": 0.6695,
+        "fitness": 0.6906,
         "generation": 64,
         "parents": [
           "ce8333e358df",
@@ -155,7 +154,7 @@
           1,
           2
         ],
-        "fitness": 0.3603,
+        "fitness": 0.4134,
         "generation": 77,
         "parents": [
           "58a0043137d9",
@@ -175,7 +174,7 @@
           4,
           1
         ],
-        "fitness": 0.5076,
+        "fitness": 0.5663,
         "generation": 82,
         "parents": [
           "1b6edc788c69",
@@ -209,6 +208,7 @@
     "autogenetic evolutionary world models for open ended astrobiological design and biosignature discovery",
     "autogenetic evolvable world models for open ended biological and chemical design",
     "autogenetic evolvable world models for open ended biological design",
+    "autogenetic hyperagent ecosystems for evolving scientific paradigms",
     "autogenetic hyperagent ecosystems with evolving communication for paradigm discovery",
     "autogenetic hyperagent ecosystems with evolving communication for scientific paradigm shifts",
     "autogenetic hyperagent ecosystems with evolving communication protocols for open ended paradigm discovery",
@@ -226,6 +226,7 @@
     "autogenetic molecular hyperagents for self evolving scientific discovery",
     "autogenetic paradigm ecosystems for open ended scientific discovery",
     "autogenetic quality diversity for self evolving scientific ecosystems",
+    "autogenetic world models for automated scientific discovery",
     "autogenetic world models for evolving scientific discovery",
     "autogenetic world models for self evolving scientific paradigms",
     "autogenetically evolving exoplanetary world models and biosignature discovery pipelines",
@@ -551,6 +552,7 @@
     "self assembling evolving scientific ecosystems for unforeseen domain generalization",
     "self assembling evolving world models for unforeseen scientific discovery",
     "self assembling scientific ecosystems for unforeseen domain discovery",
+    "self assembling scientific ecosystems with evolving communication protocols and meta learning memory architectures",
     "self assembling scientific ecosystems with evolving world models",
     "self assembling self improving scientific ecosystems for unforeseen domain discovery",
     "self designing agent architectures for open ended scientific discovery",
@@ -567,7 +569,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 87,
+  "generation": 88,
   "history": [
     {
       "date": "2026-10-08",
@@ -1436,6 +1438,16 @@
       "max_fitness": 0.669,
       "filled": 8,
       "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-24",
+      "coverage": 0.444,
+      "qd_score": 4.166,
+      "max_fitness": 0.691,
+      "filled": 8,
+      "new_elites": 1,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
