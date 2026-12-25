@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-24T13:49:42Z",
+  "updated_utc": "2026-12-25T13:43:01Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -214,6 +214,7 @@
     "autogenetic hyperagent ecosystems with evolving communication protocols for open ended paradigm discovery",
     "autogenetic hyperagents for autonomous scientific world model construction",
     "autogenetic hyperagents for iterative exoplanetary biosignature discovery and molecular origin elucidation",
+    "autogenetic meta ecosystems for recursive scientific advancement",
     "autogenetic molecular discovery self evolving chemical synthesizers",
     "autogenetic molecular discovery self evolving chemical synthesizers with dynamic repertoires",
     "autogenetic molecular discovery self evolving chemical synthesizers with evolving architectures",
@@ -569,7 +570,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 88,
+  "generation": 89,
   "history": [
     {
       "date": "2026-10-08",
@@ -1448,6 +1449,16 @@
       "max_fitness": 0.691,
       "filled": 8,
       "new_elites": 1,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-25",
+      "coverage": 0.444,
+      "qd_score": 4.166,
+      "max_fitness": 0.691,
+      "filled": 8,
+      "new_elites": 0,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
