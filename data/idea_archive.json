@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-25T13:43:01Z",
+  "updated_utc": "2026-12-26T12:57:57Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -14,27 +14,29 @@
     "n_bins": 3,
     "elites": [
       {
-        "idea_id": "6ec4afaff4a5",
-        "name": "EvolvingProtocolsMetaMemory",
-        "title": "Self-Assembling Scientific Ecosystems with Evolving Communication Protocols and Meta-Learning Memory Architectures",
-        "short_hypothesis": "AI ecosystems will accelerate open-ended scientific discovery by autonomously evolving both their inter-agent communication protocols and the meta-learning architectures governing their memory and learning processes.",
-        "abstract": "This research direction proposes the creation of self-assembling scientific ecosystems where AI agents not only evolve their internal structures and communication protocols for enhanced knowledge synthesis, but also dynamically adapt their meta-learning architectures and memory designs. By integrating insights from evolvability-driven discovery, evolving communication protocols, and meta-learning agentic memory, these ecosystems will achieve unprecedented levels of autonomy in self-improvement and open-ended scientific paradigm discovery.",
+        "idea_id": "c22d9d3af581",
+        "name": "qd_rl_ecosystems",
+        "title": "Quality-Diversity Reinforcement Learning for Evolving Scientific Agent Collectives",
+        "short_hypothesis": "Employing Quality-Diversity (QD) algorithms within a reinforcement learning (RL) framework will enable the autonomous emergence of diverse, specialized AI agent collectives that collaboratively tackle complex scientific problems, exhibiting emergent division of labor and robust adaptation.",
+        "abstract": "This research proposes integrating Quality-Diversity (QD) search into RL agent training to foster the co-evolution of specialized scientific agents, moving beyond monolithic discovery systems. By optimizing for both task performance (quality) and behavioral diversity (diversity), QD-RL will drive the formation of self-organizing, collaborative agent ecosystems capable of open-ended scientific exploration and problem-solving.",
         "concepts": [
           "Open-ended learning",
-          "Recursive self-improvement",
-          "Autonomous / LLM agents",
-          "Meta-learning",
-          "Automated scientific discovery"
+          "Quality-diversity",
+          "Coevolution",
+          "Reinforcement learning",
+          "Exploration",
+          "Emergent abilities",
+          "Self-organization",
+          "Diversity-driven search"
         ],
         "bd": [
           3,
           2
         ],
-        "fitness": 0.618,
-        "generation": 88,
+        "fitness": 0.6276,
+        "generation": 90,
         "parents": [
-          "8ab61d75bc9f",
-          "027de1710bd7"
+          "ce8333e358df"
         ]
       },
       {
@@ -214,6 +216,7 @@
     "autogenetic hyperagent ecosystems with evolving communication protocols for open ended paradigm discovery",
     "autogenetic hyperagents for autonomous scientific world model construction",
     "autogenetic hyperagents for iterative exoplanetary biosignature discovery and molecular origin elucidation",
+    "autogenetic llm ecosystems with evolving molecular and communication architectures",
     "autogenetic meta ecosystems for recursive scientific advancement",
     "autogenetic molecular discovery self evolving chemical synthesizers",
     "autogenetic molecular discovery self evolving chemical synthesizers with dynamic repertoires",
@@ -373,6 +376,7 @@
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
     "evolvability driven quality diversity ecosystems for novel scientific niches",
+    "evolvability driven self assembling scientific ecosystems for autonomous paradigm discovery",
     "evolvability driven self improving discovery ecosystems with emergent communication protocols",
     "evolvable agent architectures for open ended scientific co discovery",
     "evolvable agentic architectures for open ended scientific innovation",
@@ -503,6 +507,7 @@
     "quality diversity reinforcement learning for emergent scientific agent ecosystems",
     "quality diversity reinforcement learning for emergent scientific curricula and agent ecosystems",
     "quality diversity reinforcement learning for emergent scientific multi agent systems",
+    "quality diversity reinforcement learning for evolving scientific agent collectives",
     "quality diversity reinforcement learning for self assembling scientific agent ecosystems",
     "quality diversity reinforcement learning for self organizing scientific curricula",
     "quality diversity rl for curricula driven self assembling scientific ecosystems",
@@ -558,6 +563,7 @@
     "self assembling self improving scientific ecosystems for unforeseen domain discovery",
     "self designing agent architectures for open ended scientific discovery",
     "self evolving molecular discovery ecosystems integrated ai robotic systems with dynamic reconfiguration",
+    "self evolving scientific world models with emergent discovery protocols",
     "self improving recursive world models for autonomous open ended scientific discovery",
     "self organizing scientific ecosystems for unforeseen creative problem solving",
     "self refining hierarchical world models for accelerated scientific discovery",
@@ -570,7 +576,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 89,
+  "generation": 90,
   "history": [
     {
       "date": "2026-10-08",
@@ -1459,6 +1465,16 @@
       "max_fitness": 0.691,
       "filled": 8,
       "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-26",
+      "coverage": 0.444,
+      "qd_score": 4.175,
+      "max_fitness": 0.691,
+      "filled": 8,
+      "new_elites": 1,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
