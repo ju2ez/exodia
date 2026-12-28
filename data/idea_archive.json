@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-28T16:31:36Z",
+  "updated_utc": "2026-12-28T17:32:14Z",
   "families": [
     "Quality-diversity & evolution",
     "RL, agents & curricula",
@@ -143,24 +143,24 @@
         ]
       },
       {
-        "idea_id": "6422af12143b",
-        "name": "evolving_communication_for_discovery",
-        "title": "Evolvability-Driven Discovery Ecosystems with Evolving Communication Protocols",
-        "short_hypothesis": "AI agents that can autonomously evolve their communication protocols alongside their internal structures will accelerate the discovery of scientific paradigms by enabling more effective collaborative exploration and knowledge synthesis.",
-        "abstract": "This research direction focuses on creating AI ecosystems where agents not only evolve their internal architectures and learning mechanisms but also their communication protocols. By allowing agents to autonomously develop and refine their methods of information exchange, we hypothesize that they will overcome current limitations in multi-agent collaboration, leading to more efficient and novel scientific discoveries and paradigm shifts.",
+        "idea_id": "fc182ed36df5",
+        "name": "evo_comm_meta_chem_sys",
+        "title": "Autogenetic Communication Ecosystems for Evolving Meta-Architectures and Molecular Discovery",
+        "short_hypothesis": "Self-evolving AI agents will autonomously discover novel molecular architectures and scientific paradigms by recursively refining their communication protocols and meta-learning systems.",
+        "abstract": "This research direction merges the principles of autogenetic ecosystems for molecular discovery with evolvability-driven AI agent communication. We envision AI agents that not only evolve their internal meta-architectures and memory designs but also their communication protocols, enabling a more fluid and effective collaborative exploration of chemical space and scientific paradigms.",
         "concepts": [
-          "Multi-agent systems",
-          "Exploration"
+          "Exploration",
+          "Meta-learning"
         ],
         "bd": [
           1,
           2
         ],
-        "fitness": 0.4134,
-        "generation": 77,
+        "fitness": 0.4558,
+        "generation": 92,
         "parents": [
-          "58a0043137d9",
-          "58a0043137d9"
+          "ba14d7bc9387",
+          "6422af12143b"
         ]
       },
       {
@@ -195,6 +195,7 @@
     "autogenetic astro ecosystems for recursive biosignature discovery and world model evolution",
     "autogenetic astro ecosystems for recursive biosignature evolution",
     "autogenetic astrochemical hyperagents for universal biosignature synthesis",
+    "autogenetic communication ecosystems for evolving meta architectures and molecular discovery",
     "autogenetic ecosystems for evolvably communicating scientific discovery agents",
     "autogenetic ecosystems for evolving molecular and meta architectures",
     "autogenetic ecosystems with evolvably designed communication protocols for open ended scientific discovery",
@@ -335,6 +336,7 @@
     "evolutionary quality diversity for autonomous scientific ecosystems",
     "evolutionary quality diversity for autonomous scientific ecosystems with rl driven curricula",
     "evolutionary quality diversity for autonomous self assembling scientific ecosystems enabling unforeseen domain discovery",
+    "evolutionary quality diversity for curriculum guided rl agents in scientific ecosystems",
     "evolutionary quality diversity for emergent scientific ecosystems",
     "evolutionary quality diversity for emergent scientific world model ecosystems",
     "evolutionary quality diversity for generalizable scientific creativity",
@@ -376,6 +378,7 @@
     "evolvability driven ecosystems for open ended representation discovery and scientific paradigm shifts",
     "evolvability driven evolutionary quality diversity for autonomous scientific paradigm shifts",
     "evolvability driven quality diversity ecosystems for novel scientific niches",
+    "evolvability driven quality diversity ecosystems with adaptive communication",
     "evolvability driven quality diversity ecosystems with dynamic communication protocols",
     "evolvability driven self assembling scientific ecosystems for autonomous paradigm discovery",
     "evolvability driven self improving discovery ecosystems with emergent communication protocols",
@@ -578,7 +581,7 @@
     "verifiable recursive world models for safe open ended automated science",
     "verifiable self refinement of recursive world models for safe scientific discovery"
   ],
-  "generation": 91,
+  "generation": 92,
   "history": [
     {
       "date": "2026-10-08",
@@ -1487,6 +1490,16 @@
       "max_fitness": 0.691,
       "filled": 8,
       "new_elites": 0,
+      "llm_calls": 6,
+      "model": "gemini-2.5-flash-lite"
+    },
+    {
+      "date": "2026-12-28",
+      "coverage": 0.444,
+      "qd_score": 4.218,
+      "max_fitness": 0.691,
+      "filled": 8,
+      "new_elites": 1,
       "llm_calls": 6,
       "model": "gemini-2.5-flash-lite"
     }
